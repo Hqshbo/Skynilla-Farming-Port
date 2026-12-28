@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "skynilla_farming",
+  "version": "${version}",
+  "name": "Skynilla Farming",
+  "description": "Farming tools, fortune, armor and talismans for Skynilla.",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.example.farming.FarmingMod"
+    ]
+  },
+  "mixins": [
+    "skynilla_farming.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.19.3",
+    "minecraft": "~26.2",
+    "java": ">=25",
+    "fabric-api": "*",
+    "hyperion": ">=1.7"
+  }
+}

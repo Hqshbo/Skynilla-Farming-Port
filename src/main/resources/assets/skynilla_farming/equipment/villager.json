@@ -1,0 +1,14 @@
+{
+  "layers": {
+    "humanoid": [
+      {
+        "texture": "skynilla_farming:villager"
+      }
+    ],
+    "humanoid_leggings": [
+      {
+        "texture": "skynilla_farming:villager"
+      }
+    ]
+  }
+}

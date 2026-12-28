@@ -1,0 +1,14 @@
+{
+  "layers": {
+    "humanoid": [
+      {
+        "texture": "skynilla_farming:harvester"
+      }
+    ],
+    "humanoid_leggings": [
+      {
+        "texture": "skynilla_farming:harvester"
+      }
+    ]
+  }
+}
