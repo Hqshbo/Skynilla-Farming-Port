@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "skynilla_farming:item/divine_sugar_cane"
+  }
+}

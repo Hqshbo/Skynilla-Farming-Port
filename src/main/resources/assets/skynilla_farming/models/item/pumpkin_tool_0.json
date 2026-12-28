@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/handheld",
+  "textures": {
+    "layer0": "skynilla_farming:item/pumpkin_tool_0"
+  }
+}
