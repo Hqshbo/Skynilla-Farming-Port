@@ -1,0 +1,32 @@
+{
+  "values": [
+    "skynilla_farming:wheat_tool_0",
+    "skynilla_farming:wheat_tool_1",
+    "skynilla_farming:wheat_tool_2",
+    "skynilla_farming:carrot_tool_0",
+    "skynilla_farming:carrot_tool_1",
+    "skynilla_farming:carrot_tool_2",
+    "skynilla_farming:potato_tool_0",
+    "skynilla_farming:potato_tool_1",
+    "skynilla_farming:potato_tool_2",
+    "skynilla_farming:cane_tool_0",
+    "skynilla_farming:cane_tool_1",
+    "skynilla_farming:cane_tool_2",
+    "skynilla_farming:cactus_tool_0",
+    "skynilla_farming:cactus_tool_1",
+    "skynilla_farming:cactus_tool_2",
+    "skynilla_farming:melon_tool_0",
+    "skynilla_farming:melon_tool_1",
+    "skynilla_farming:melon_tool_2",
+    "skynilla_farming:pumpkin_tool_0",
+    "skynilla_farming:pumpkin_tool_1",
+    "skynilla_farming:pumpkin_tool_2",
+    "skynilla_farming:cocoa_tool_0",
+    "skynilla_farming:cocoa_tool_1",
+    "skynilla_farming:cocoa_tool_2",
+    "skynilla_farming:wart_tool_0",
+    "skynilla_farming:wart_tool_1",
+    "skynilla_farming:wart_tool_2",
+    "skynilla_farming:heaven_sent_harvester"
+  ]
+}

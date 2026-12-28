@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "IRI",
+    "RTR",
+    "IRI"
+  ],
+  "key": {
+    "I": "minecraft:iron_ingot",
+    "R": "hyperion:enchanted_redstone",
+    "T": "minecraft:crafting_table"
+  },
+  "result": {
+    "id": "skynilla_farming:compacter",
+    "count": 1
+  }
+}

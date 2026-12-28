@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "XXX",
+    "XXX",
+    "XXX"
+  ],
+  "key": {
+    "X": "hyperion:enchanted_potato"
+  },
+  "result": {
+    "id": "skynilla_farming:bucket_of_enchanted_potato",
+    "count": 1
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "description": {
+    "translate": "enchantment.skynilla_farming.blessing",
+    "color": "gold"
+  },
+  "supported_items": "#skynilla_farming:farming_tools",
+  "weight": 2,
+  "max_level": 10,
+  "min_cost": {
+    "base": 22,
+    "per_level_above_first": 1000
+  },
+  "max_cost": {
+    "base": 60,
+    "per_level_above_first": 1000
+  },
+  "anvil_cost": 4,
+  "slots": [
+    "mainhand"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    " C ",
+    "CEC",
+    " C "
+  ],
+  "key": {
+    "C": "hyperion:enchanted_carrot",
+    "E": "minecraft:emerald"
+  },
+  "result": {
+    "id": "skynilla_farming:vegetable_bracelet",
+    "count": 1
+  }
+}
